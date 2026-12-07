@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "kind": "catalog",
+ "version": 8,
+ "notes": "Última correção: a carta 279 da Futebol 2013/14 (Sporting) passa a Cédric. Inclui todas as correções feitas até agora (2 cartas).",
+ "collections": [
+  {
+   "id": "futebol-2013-14",
+   "title": "Futebol 2013/14",
+   "publisher": "Panini",
+   "source": "https://www.cromos.pt/collection/38/futebol-2013-14-panini",
+   "complete": false
+  },
+  {
+   "id": "idolos-2026-27",
+   "title": "Ídolos do Futebol Português 2026/27",
+   "publisher": "Panini",
+   "source": "https://www.cromos.pt/collection/335/idolos-do-futebol-portugues-2026-2027-panini",
+   "complete": false
+  }
+ ],
+ "cards": [
+  {
+   "collection": "futebol-2013-14",
+   "club": "SCP",
+   "number": "279",
+   "name": "Cédric",
+   "variant": "",
+   "section": "Sporting",
+   "extra": false
+  },
+  {
+   "collection": "idolos-2026-27",
+   "club": "SCP",
+   "number": "240",
+   "name": "Irankunda",
+   "variant": "",
+   "section": "Express",
+   "extra": false
+  }
+ ]
+}
